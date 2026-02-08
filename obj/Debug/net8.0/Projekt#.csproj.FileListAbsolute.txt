@@ -12,3 +12,4 @@ C:\Programmering2\Projekt#\obj\Debug\net8.0\refint\Projekt#.dll
 C:\Programmering2\Projekt#\obj\Debug\net8.0\Projekt#.pdb
 C:\Programmering2\Projekt#\obj\Debug\net8.0\Projekt#.genruntimeconfig.cache
 C:\Programmering2\Projekt#\obj\Debug\net8.0\ref\Projekt#.dll
+C:\Programmering2\Projekt#\obj\Debug\net8.0\Projekt#.sourcelink.json
